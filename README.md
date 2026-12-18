@@ -1,6 +1,6 @@
-# 🚀 Galaxy Defender
+# 🚀 Galaxy Shooter
 
-**Galaxy Defender** is a browser-based arcade space shooter game developed using HTML, CSS, and JavaScript. Control your spaceship, shoot incoming enemy aircraft, survive the galaxy battlefield, and defeat the powerful boss to win!
+**Galaxy Defender or Galaxy Shooter** is a browser-based arcade space shooter game similar to traditional galaxy shooter developed using HTML, CSS, and JavaScript. Control your spaceship, shoot incoming enemy aircraft, survive the galaxy battlefield, and defeat the powerful boss to win!
 
 ## 🌌 Features
 
